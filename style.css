@@ -1,0 +1,361 @@
+/* ================================ */
+/* İSTANBUL TANITIM SİTESİ - CSS    */
+/* ================================ */
+
+/* ================================ */
+/* GENEL                            */
+/* ================================ */
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:#f4f1ea;
+    color:#2c2c2c;
+}
+
+.conteiner{
+    width:100%;
+    min-height:100vh;
+}
+
+/* ================================ */
+/* HEADER                           */
+/* ================================ */
+
+header{
+    width:100%;
+    height:65px;
+    background-color:#0c2340;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:100;
+    box-shadow:0 2px 12px rgba(0,0,0,0.3);
+}
+
+.headerortala{
+    width:75%;
+    height:65px;
+    margin:auto;
+}
+
+.dmenu ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+}
+
+.dmenu ul li{
+    float:left;
+}
+
+.dmenu ul li a{
+    display:block;
+    text-decoration:none;
+    color:#c8b88a;
+    margin-left:5px;
+    width:140px;
+    height:65px;
+    background-color:transparent;
+    line-height:65px;
+    text-align:center;
+    font-size:15px;
+    font-weight:bold;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    transition:all 0.3s ease;
+}
+
+.dmenu ul li a:hover{
+    color:#fff;
+    background-color:rgba(200,184,138,0.15);
+}
+
+/* ================================ */
+/* FOOTER                           */
+/* ================================ */
+
+footer{
+    width:100%;
+    height:60px;
+    background-color:#0c2340;
+    margin-top:40px;
+    clear:both;
+    text-align:center;
+}
+
+.footeeryazisol{
+    color:#c8b88a;
+    font-size:14px;
+    line-height:60px;
+    letter-spacing:0.5px;
+}
+
+/* ================================ */
+/* ANA SAYFA - BANNER               */
+/* ================================ */
+
+.banner{
+    width:100%;
+    height:420px;
+    margin-top:65px;
+    background:linear-gradient(rgba(12,35,64,0.7), rgba(12,35,64,0.85)), url('images/foto1.webp') center/cover no-repeat;
+    text-align:center;
+    padding-top:120px;
+}
+
+.banner h1{
+    color:#fff;
+    font-size:52px;
+    margin:0px;
+    letter-spacing:3px;
+    text-shadow:0 2px 20px rgba(0,0,0,0.4);
+}
+
+.banner p{
+    color:#c8b88a;
+    font-size:20px;
+    margin-top:18px;
+    letter-spacing:2px;
+    font-style:italic;
+}
+
+/* ================================ */
+/* ANA SAYFA - KARTLAR              */
+/* ================================ */
+
+.contentortala{
+    width:85%;
+    max-width:1200px;
+    margin:auto;
+    margin-top:-40px;
+    position:relative;
+    z-index:10;
+}
+
+.kutu{
+    width:46%;
+    float:left;
+    margin:2%;
+    background-color:#fff;
+    border-radius:10px;
+    padding:0;
+    overflow:hidden;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kutu:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 30px rgba(0,0,0,0.15);
+}
+
+.kutu img{
+    width:100%;
+    height:220px;
+    display:block;
+}
+
+.kutu h2{
+    font-size:20px;
+    color:#0c2340;
+    margin:15px 15px 8px 15px;
+    padding-bottom:8px;
+    border-bottom:2px solid #c8b88a;
+}
+
+.kutu p{
+    font-size:14px;
+    color:#555;
+    line-height:22px;
+    margin:8px 15px;
+}
+
+.butonbir{
+    display:inline-block;
+    width:140px;
+    height:38px;
+    background-color:#0c2340;
+    border-radius:4px;
+    line-height:38px;
+    text-align:center;
+    font-size:14px;
+    font-weight:bold;
+    color:#c8b88a;
+    text-decoration:none;
+    margin:10px 15px 15px 15px;
+    letter-spacing:0.5px;
+    transition:all 0.3s ease;
+}
+
+.butonbir:hover{
+    background-color:#c8b88a;
+    color:#0c2340;
+}
+
+.temizle{
+    clear:both;
+}
+
+/* ================================ */
+/* İÇERİK SAYFALARI                 */
+/* (sbz, yemekleri,                 */
+/*  tarihieserler,                  */
+/*  dahafazlabilgi)                 */
+/* ================================ */
+
+section{
+    display:block;
+    margin-top:65px;
+}
+
+.icerik{
+    width:80%;
+    max-width:1100px;
+    margin:auto;
+    margin-top:40px;
+    padding-bottom:30px;
+}
+
+.baslik{
+    font-size:32px;
+    color:#0c2340;
+    border-left:5px solid #c8b88a;
+    padding-left:18px;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+.altbaslik{
+    font-size:24px;
+    color:#0c2340;
+    margin-top:40px;
+    padding-bottom:10px;
+    border-bottom:2px solid #c8b88a;
+    position:relative;
+}
+
+.altbaslik::after{
+    content:'';
+    position:absolute;
+    bottom:-2px;
+    left:0;
+    width:60px;
+    height:2px;
+    background-color:#b8342e;
+}
+
+.yazi{
+    font-size:16px;
+    line-height:28px;
+    margin-top:12px;
+    text-align:justify;
+    color:#444;
+}
+
+.icerik .kutu{
+    display:flex;
+    gap:25px;
+    margin-top:30px;
+    align-items:stretch;
+    width:100%;
+    float:none;
+    margin-left:0;
+    margin-right:0;
+    background-color:#fff;
+    border:none;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 3px 15px rgba(0,0,0,0.07);
+    transition:box-shadow 0.3s ease;
+}
+
+.icerik .kutu:hover{
+    box-shadow:0 6px 25px rgba(0,0,0,0.12);
+    transform:none;
+}
+
+.foto{
+    flex:1;
+    min-width:250px;
+    height:280px;
+    border-radius:8px;
+    overflow:hidden;
+    background:#e0d8cc;
+}
+
+.foto img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform 0.4s ease;
+}
+
+.icerik .kutu:hover .foto img{
+    transform:scale(1.05);
+}
+
+.metinkutu{
+    flex:2;
+    padding:5px 0;
+}
+
+/* ================================ */
+/* YAZI SAYFALARI                   */
+/* (hakkımızda, içindekiler,        */
+/*  iletişim)                       */
+/* ================================ */
+
+.yazilar{
+    width:100%;
+    min-height:600px;
+    background-color:rgba(255,255,255,0.92);
+    padding:40px 0px;
+}
+
+.yazilar .baslik{
+    margin-left:40px;
+}
+
+.yaziuc{
+    margin-left:40px;
+    margin-right:40px;
+    font-size:17px;
+    line-height:32px;
+    color:#444;
+}
+
+.yaziilk{
+    font-size:17px;
+    margin-left:40px;
+    color:#555;
+    line-height:28px;
+}
+
+.yaziiki{
+    font-size:22px;
+    color:#0c2340;
+    margin-left:40px;
+    margin-top:30px;
+    font-weight:bold;
+    padding-left:12px;
+    border-left:3px solid #c8b88a;
+}
+
+.yazii{
+    margin-left:40px;
+    margin-right:40px;
+    font-size:17px;
+    line-height:32px;
+    color:#444;
+}
+
+.yaziucmavi{
+    color:#0c2340;
+    font-weight:bold;
+}
